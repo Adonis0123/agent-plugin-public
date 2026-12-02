@@ -7,7 +7,7 @@ generated; keep both with the folder when you copy it.
 - Source: MrGeDiao/shuorenhua
 - URL: https://github.com/MrGeDiao/shuorenhua.git
 - Path: skills/shuorenhua
-- Upstream tree: 16827b2804f7574fb9c2088eb1afcf69d921152d (git tree of the folder when it was installed)
-- Local tree: 16827b2804f7574fb9c2088eb1afcf69d921152d
+- Upstream tree: 8489ce53ba6213b586ae6dd4cfe0d17a9666976d (git tree of the folder when it was installed)
+- Local tree: 8489ce53ba6213b586ae6dd4cfe0d17a9666976d
 - Modified locally: no
 - License: UPSTREAM-LICENSE (the upstream repository's license text, unchanged)
