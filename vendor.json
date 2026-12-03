@@ -28,15 +28,6 @@
       "modified": true,
       "license": "skills/verification-before-completion/UPSTREAM-LICENSE"
     },
-    "test-driven-development": {
-      "source": "obra/superpowers",
-      "sourceUrl": "https://github.com/obra/superpowers.git",
-      "skillPath": "skills/test-driven-development/SKILL.md",
-      "upstreamTree": "847144cf0824095922c0d4875648b9fa74877e1a",
-      "localTree": "847144cf0824095922c0d4875648b9fa74877e1a",
-      "modified": false,
-      "license": "skills/test-driven-development/UPSTREAM-LICENSE"
-    },
     "commit": {
       "source": "adonis0123/adonis-skills",
       "sourceUrl": "https://github.com/adonis0123/adonis-skills.git",
