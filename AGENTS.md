@@ -2,7 +2,7 @@
 
 # Global Rules
 
-个人 coding agent 约定，Antigravity（agy）/ Claude Code / Codex / Grok / Cursor 等多端共用。本文只写删掉会出错的规则（可附一句原因，不写事故经过）。
+个人 coding agent 约定，Antigravity（agy）/ Claude Code / Codex / Grok / Cursor 多端共用。只写删掉会出错的规则（可附一句原因，不写事故经过）。
 
 ## Communication
 
@@ -40,7 +40,7 @@ Never expose secrets, tokens, credentials, cookies, private keys, or private use
 - 派了调研或后台 agent 时，等结果全部回来、汇总后再一次性提问，不在等待期间先抛问题；只有调研方向取决于答案时才先问。每题自带背景、选项差异和推荐，用户不翻前文也能答。
 - 要用户手动跑命令时（含被权限拦下）：先指宿主的重试或授权界面；仍要跑就只复制一行（≤120 字、最多两个 `&&`、不带 `| tail` 这类自查尾巴，多步写成脚本只复制 `zsh <脚本>`），草稿等用户要了才复制。
 - 被拦先分类：环境做不到（没网、sudo 要密码、浏览器连不上）就换已授权工具或另一端 agent，再不行写交接脚本给用户跑。安全策略拦下（`deny`、hook、分类器）就写交接脚本，把一行运行命令复制给用户本人跑；用户亲自拒绝过的就停下问。后两类都不自己执行，也不换工具或 agent 绕过去。
-- 删文件或目录用 `trash <路径>`（macOS 自带 `/usr/bin/trash`，没有时先问用户），不用 `rm -r`，系统临时目录（`/tmp`、`$TMPDIR`）除外（全权限下误删找不回，进废纸篓能恢复）。
+- 删文件或目录用 `trash <路径>`（`/usr/bin/trash`，没有时先问用户），不用 `rm -r`（误删找不回），`/tmp`、`$TMPDIR` 除外。
 - 用户说停掉、关掉某个定时任务或规则时，用暂停或禁用，并核实状态；不删配置，除非用户明确说删。
 
 ## Compact instructions
