@@ -117,10 +117,6 @@ You MUST complete each phase before proceeding to the next.
    - Keep tracing up until you find the source
    - Fix at source, not at symptom
 
-6. **Bound the suspect path before adding a limiter**
-
-   When one client floods one endpoint, count the maximum calls that path can emit per trigger (tabs, retries, broadcasts) before proposing a rate limit or backoff. A library call that looks like "fetch once" may broadcast and make every other tab fetch again — read that implementation, including the flag that suppresses the echo. If the observed rate is orders of magnitude above that bound, the path is not the loop: say so, and do not add a limiter "just in case" on a one-off that the code cannot produce. A limiter hides the real caller and changes behavior you have not reproduced.
-
 ### Phase 2: Pattern Analysis
 
 **Find the pattern before fixing:**
@@ -232,7 +228,7 @@ If you catch yourself thinking:
 
 **ALL of these mean: STOP. Return to Phase 1.**
 
-**If 3+ fixes failed:** Question the architecture (see Phase 4.5)
+**If 3+ fixes failed:** Question the architecture (see Phase 4, step 5)
 
 ## your human partner's Signals You're Doing It Wrong
 

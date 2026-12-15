@@ -7,7 +7,7 @@ generated; keep both with the folder when you copy it.
 - Source: obra/superpowers
 - URL: https://github.com/obra/superpowers.git
 - Path: skills/systematic-debugging
-- Upstream tree: 774f23e27e35cb0a89ede39156e7b079fbb84190 (git tree of the folder when it was installed)
-- Local tree: b506c36692e5699c715711ead904311c6c6d6ffe
-- Modified locally: yes: the local copy differs from the upstream folder (the plugin owner compares them with agent-env's plugin vendor-diff command, skill systematic-debugging)
+- Upstream tree: 3b1676fa82dd5df1bf484191646c6a80274ff1be (git tree of the folder when it was installed)
+- Local tree: 3b1676fa82dd5df1bf484191646c6a80274ff1be
+- Modified locally: no
 - License: UPSTREAM-LICENSE (the upstream repository's license text, unchanged)

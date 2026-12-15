@@ -5,8 +5,8 @@
       "source": "MrGeDiao/shuorenhua",
       "sourceUrl": "https://github.com/MrGeDiao/shuorenhua.git",
       "skillPath": "skills/shuorenhua/SKILL.md",
-      "upstreamTree": "8489ce53ba6213b586ae6dd4cfe0d17a9666976d",
-      "localTree": "8489ce53ba6213b586ae6dd4cfe0d17a9666976d",
+      "upstreamTree": "908c1eb5d924d23d9a6c4119e89779b5fa2c349a",
+      "localTree": "908c1eb5d924d23d9a6c4119e89779b5fa2c349a",
       "modified": false,
       "license": "skills/shuorenhua/UPSTREAM-LICENSE"
     },
@@ -14,9 +14,9 @@
       "source": "obra/superpowers",
       "sourceUrl": "https://github.com/obra/superpowers.git",
       "skillPath": "skills/systematic-debugging/SKILL.md",
-      "upstreamTree": "774f23e27e35cb0a89ede39156e7b079fbb84190",
-      "localTree": "b506c36692e5699c715711ead904311c6c6d6ffe",
-      "modified": true,
+      "upstreamTree": "3b1676fa82dd5df1bf484191646c6a80274ff1be",
+      "localTree": "3b1676fa82dd5df1bf484191646c6a80274ff1be",
+      "modified": false,
       "license": "skills/systematic-debugging/UPSTREAM-LICENSE"
     },
     "verification-before-completion": {
