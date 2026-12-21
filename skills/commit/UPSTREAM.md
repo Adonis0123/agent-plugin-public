@@ -7,7 +7,7 @@ generated; keep both with the folder when you copy it.
 - Source: adonis0123/adonis-skills
 - URL: https://github.com/adonis0123/adonis-skills.git
 - Path: skills/commit
-- Upstream tree: 81c62bbe44095bd8f21d077ab19e314894251914 (git tree of the folder when it was installed)
-- Local tree: 81c62bbe44095bd8f21d077ab19e314894251914
+- Upstream tree: 99d2f16fa06d1589d83c7ca1599a7ac1f3a3d698 (git tree of the folder when it was installed)
+- Local tree: 99d2f16fa06d1589d83c7ca1599a7ac1f3a3d698
 - Modified locally: no
 - License: UPSTREAM-LICENSE (the upstream repository's license text, unchanged)
